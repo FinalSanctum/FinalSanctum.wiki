@@ -1,0 +1,23 @@
+** Custom gear with listed Stats
+
+|Champion's Galea|CRITHITRATE: 4|ACC: 8|ATT: 8|STR:8
+
+|Anwig Salade|CRIT_DMG_INCREASE: 10|ACC: 8|ATT: 8|STR:8
+
+|Selenian Cap|MAGIC_DAMAGE: 10|ENMITY: -5 |FASTCAST: 4|INT/MND: 4
+
+|Tatsumaki Sitagoromo|MP: 35|ENHANCE: 15|ENFEEBLE: 15|DARK: 15
+
+|Blitzer Poleyn|CRITHITRATE: 4|HP: 25|ACC: 8|ATT: 15
+
+|Desultor Tassets|CRITHITRATE: 4|CRIT_DMG_INCREASE: 10|ATT: 15|~~~~~~~
+
+|Mirke Wardecors|DOUBLE_ATTACK: 3|CRIT_DMG_INCREASE: 10|ACC: 10|ATT: 10
+
+|Royal Redingote|MACC: 10|MAGIC_DAMAGE: 10|ENMITY: -5|FASTCAST: 4
+
+|Nuevo Coselete|STORETP: 4|CRITHITRATE: 4|ACC: 10|ATT: 10
+
+
+
+| Perle Set | Aurore Set | Teal Set
