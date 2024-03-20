@@ -1,0 +1,49 @@
+NPC: Mounts - The Colosseum
+
+Enter via Odyssean Passage (Northern San d'Oria, Port Bastok, Port Windurst)
+
+To obtain mounts you will need to have certain items.
+------------
+|♪Tiger  | 100 Beastmen Seal
+|♪Dhalmel | 110 Beastmen Seal
+|♪Beetle | 120 Beastmen Seal
+
+------------
+| ♪Morbol | 100 Kindred Seal
+| ♪Levitus | 110 Kindred Seal
+| ♪Spectral Chair | 120 Kindred Seal
+
+------------
+| ♪Hippogryph | 100 Kindred crest
+| ♪Crawler | 110 Kindred crest
+| ♪Bomb | 120 Kindred crest
+
+------------
+| ♪Doll | 100 Ancient Beastcoins
+| ♪Coeurl | 110 Ancient Beastcoins
+| ♪Sheep | 120 Ancient Beastcoins
+
+------------
+| ♪Xzomit | 10 Xzomit Organ and 10 Hpemde Organ and 2 Yovra Organ
+| ♪Phuabo | 10 Phuabo Organ and 10 Aern Organ and 2 Yovra Organ
+
+------------
+| ♪Wivre | 100 Alexandrite
+| ♪Raaz | 110 Alexandrite
+| ♪Buffalo | 120 Alexandrite
+
+------------
+| ♪Goobbue | 100 One Byne Bill
+| ♪Adamantoise | 100 Ordelle Bronzepiece
+| ♪Red Crab | 100 Tukuku Whiteshell
+
+------------
+| ♪Spheroid | Ru'Aun Coffer Key and Ve'Lugannon Coffer Key
+| ♪Crab | Kuftal Coffer Key and Quicksand coffer key
+| ♪Magic Pot | Cursed key and Prelate key
+| ♪Warmachine | Davoi Chest Key and Ghelsba chest key
+
+------------
+| ♪Moogle | Copy of Rem's Tale, chapter 8, 9, 10
+| ♪Red Raptor | Copy of Rem's Tale, chapter 1, 2 
+| ♪Golden Bomb | Copy of Rem's Tale, chapter 3, 4 
