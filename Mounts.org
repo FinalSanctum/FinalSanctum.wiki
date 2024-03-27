@@ -1,6 +1,6 @@
 NPC: Mounts - The Colosseum
 
-Enter via Odyssean Passage (Northern San d'Oria, Port Bastok, Port Windurst)
+Enter via Colosseum Crystal (Northern San d'Oria, Port Bastok, Port Windurst)
 
 To obtain mounts you will need to have certain items.
 ------------
