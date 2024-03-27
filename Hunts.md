@@ -1,6 +1,6 @@
 **Start NPC**: Hunts - The Colosseum
 
-Enter via Odyssean Passage (Northern San d'Oria, Port Bastok, Port Windurst)
+Enter via Colosseum Crystal (Northern San d'Oria, Port Bastok, Port Windurst)
 
 **Repeatable**: Yes (weekly)
 
