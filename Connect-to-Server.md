@@ -1,6 +1,7 @@
 **This is for first Install if never did FFXI before**
 
-Download and run the installation files located at [Installer](https://drive.google.com/file/d/193dRJvc9OeaB1E5zVd5VepdQULBOl4ZB/view?usp=sharing)
+Download and run the installation files located at [Installer](https://drive.google.com/file/d/193dRJvc9OeaB1E5zVd5VepdQULBOl4ZB/view?usp=drive_link)
+
 
 Install the following components in the install files:
 * PlayOnline Viewer
@@ -16,7 +17,7 @@ Once it saved exit PlayOnline
 
 Next will have to patch FFXI so can be updated
 
-[Download Patch](https://www.dropbox.com/s/8h4i6lyarhksz7i/FFXI-UpdatePatch.zip?dl=1)
+[Download Patch](https://drive.google.com/file/d/1PKaLD6jhWrzRE_RIZDGRodgmalwTlMhR/view?usp=drive_link)
 
 Extract contents and copy to your FFXI directory C:\Program Files (x86)\PlayOnline\SquareEnix\FINAL FANTASY XI or location of your FFXI is Installed
 
@@ -44,6 +45,8 @@ After that you are ready to connect.
 Download [Ashita](https://www.ashitaxi.com/) 
 
 Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases/tag/v1.1.0)
+
+Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1IFfMVmOl5afv0huHUGrgLeYgtYwnq00F/view?usp=drive_link)
 
 NOTE: ASHITA WILL INSTALL INTO WHATEVER DIRECTORY YOU PLACE THE DOWNLOADED EXECUTABLE FROM.
 So make sure place in a New Folder of location you want it
