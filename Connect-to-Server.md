@@ -17,7 +17,7 @@ Once it saved exit PlayOnline
 
 Next will have to patch FFXI so can be updated
 
-[Download Patch](https://drive.google.com/file/d/1PKaLD6jhWrzRE_RIZDGRodgmalwTlMhR/view?usp=drive_link)
+[Download Patch](https://drive.google.com/file/d/1bMWP1RukqNJKeFc5C7EBTVd6YzwwTW9f/view?usp=sharing)
 
 Extract contents and copy to your FFXI directory C:\Program Files (x86)\PlayOnline\SquareEnix\FINAL FANTASY XI or location of your FFXI is Installed
 
