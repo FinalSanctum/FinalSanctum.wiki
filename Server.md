@@ -4,7 +4,7 @@
 
 [Server Rules](https://github.com/FinalSanctum/FinalSanctum/wiki/Server-Rules)
 
-[Server Connect](https://github.com/FinalSanctum/FinalSanctum/wiki/Connect-to-Server)
+[Server Connect](https://github.com/FinalSanctum/FinalSanctum/wiki/Server-Connection)
 
 [Known Bugs](https://github.com/FinalSanctum/FinalSanctum/wiki/Known-Bugs)
 
