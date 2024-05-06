@@ -44,9 +44,9 @@ After that you are ready to connect.
 
 Download [Ashita](https://www.ashitaxi.com/) 
 
-Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases/tag/v1.1.0)
+Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases)
 
-Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1IFfMVmOl5afv0huHUGrgLeYgtYwnq00F/view?usp=drive_link)
+Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1mG_Y5QmnXDy0ACDsNDiXOc2sqbPmiScI/view?usp=sharing)
 
 NOTE: ASHITA WILL INSTALL INTO WHATEVER DIRECTORY YOU PLACE THE DOWNLOADED EXECUTABLE FROM.
 So make sure place in a New Folder of location you want it
@@ -87,7 +87,7 @@ Insert the following commands to the Command section (replacing everything thatâ
 
 Download [Windower](https://www.windower.net/) 
 
-Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases/tag/v1.1.0) 
+Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases) 
 
 Start Windower after installation.
 Create a profile, highlight your new profile, and click on the pencil icon to adjust your desired settings.
