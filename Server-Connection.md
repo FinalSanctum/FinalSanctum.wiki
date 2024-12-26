@@ -46,7 +46,7 @@ Download [Ashita](https://www.ashitaxi.com/)
 
 Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases)
 
-Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1x_zRGfILKS3nxcV2il2sryBj9FnPJ3ch/view?usp=sharing)
+Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/15dlxDulEFblmXr-M2LpyFFtZt6-kpi04/view?usp=sharing)
 
 NOTE: ASHITA WILL INSTALL INTO WHATEVER DIRECTORY YOU PLACE THE DOWNLOADED EXECUTABLE FROM.
 So make sure place in a New Folder of location you want it
