@@ -26,7 +26,7 @@
 
 [Assault Gear](https://github.com/FinalSanctum/FinalSanctum/wiki/Assault-Gear)
 
-[Salvage Gear](https://github.com/FinalSanctum/FinalSanctum/wiki/Salvage-Gear)
+[Salvage Gear](https://github.com/FinalSanctum/FinalSanctum/wiki/Salvage)
 
 [Mythic Weapons](https://github.com/FinalSanctum/FinalSanctum/wiki/Mythic-Weapon)
 
