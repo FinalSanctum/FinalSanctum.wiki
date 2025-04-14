@@ -1,8 +1,10 @@
-!signet -- Grants Signet
+!signet -- Grants Signet based on rank
 
-!sanction -- Grants Sanction
+!sanction -- Grants Sanction based on rank
 
 !sigil -- Grants Sigil
+
+!drk - Tells player with remaining kills left for drk quest
 
 !mogshop -- Opens shop 
 
@@ -12,8 +14,10 @@
 
 !hideme -- Allows server to see when you log in or not
 
-!yell -- Sends server wide yell - 5 minute timer
-
 !ridechocobo - You can do colors RED, BLUE, BLACK, GREEN, YELLOW "Example !ridechocobo red"
+
+!yell - Zone wide /yell
+
+!servertime - Shows the server time
 
 !points - Displays currency
