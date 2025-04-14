@@ -38,7 +38,7 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td align="center">Ash Dragon</td>
+<td align="center">Jailer Of Temperance</td>
 <td align="center">Iota Ring</td>
 </tr>
 <tr>
@@ -46,31 +46,7 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td align="center">Xolotl</td>
-<td align="center">Mirke Wardecors<br>Royal Redingote<br>Nuevo Coselete</td>
-</tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
-</tr>
-<tr>
-<td align="center">Shikigami Weapon</td>
-<td align="center">Tatsumaki Sitagoromo<br>Desultor Tassets<br>Blitzer Poleyn</td>
-</tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
-</tr>
-<tr>
-<td align="center">Ocean Sahagin</td>
-<td align="center">Champion’s Galea<br>Anwig Salade<br>Selenian Cap</td>
-</tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
-</tr>
-<tr>
-<td align="center">Voluptuous Vivian</td>
+<td align="center">Jailer Of Fortitude</td>
 <td align="center">Zahak’s Mail<br>Morgana’s Choker</td>
 </tr>
 </tbody>
