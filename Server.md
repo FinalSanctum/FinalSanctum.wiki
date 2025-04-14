@@ -46,7 +46,7 @@
 
 [Gear](https://github.com/FinalSanctum/FinalSanctum/wiki/Custom-Gear)
 
-[Voidwatch](https://github.com/FinalSanctum/FinalSanctum/wiki/Custom-Voidwatch)
+[Voidwatch](https://github.com/FinalSanctum/FinalSanctum/wiki/Voidwatch)
 
 [Fetes](https://github.com/FinalSanctum/FinalSanctum/wiki/Fetes)
 
