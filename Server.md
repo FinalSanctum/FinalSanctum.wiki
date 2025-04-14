@@ -16,6 +16,8 @@
 
 [Commands](https://github.com/FinalSanctum/FinalSanctum/wiki/Commands)
 
+[Chest](https://github.com/FinalSanctum/FinalSanctum/wiki/Chest)
+
 [PvP](https://github.com/FinalSanctum/FinalSanctum/wiki/PvP)
 
 [Relic](https://github.com/FinalSanctum/FinalSanctum/wiki/One-Time-Relic)
