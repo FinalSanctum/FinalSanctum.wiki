@@ -2,7 +2,7 @@ Area: Lower Jeuno
 
 NPC: Rakuru-Rakoru
 
-Rakuru-Rakoru will allow you store Forgotten obtained from Dynamis. They will be a 1:1 ratio.
+Rakuru-Rakoru will allow you store Forgotten obtained from Dynamis. You will be able to take out 10, 50 or All.
 
 >Forgotten Thought
 
