@@ -1,1 +1,5 @@
-We have custom chest in varies zones
+Certain zones in Vana'diel will have custom chest
+
+> Qufim Island
+
+> Gustav Tunnel
