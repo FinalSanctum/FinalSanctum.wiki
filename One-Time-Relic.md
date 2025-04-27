@@ -1,6 +1,6 @@
 Starting NPC: Relic - The Colosseum
 
-Enter via Odyssean Passage (Northern San d'Oria, Port Bastok, Port Windurst)
+Enter via Colosseum Crystal (Northern San d'Oria, Port Bastok, Port Windurst)
 
 Would you like to have a relic? If you get Craft 100, be able to obtain One time Relic.
 
