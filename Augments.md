@@ -78,6 +78,18 @@ NPC: Weapons
 
 Area: The Colosseum
 
+* Iridal Staff
+
+>Augments: HP+1 MP+1, Enmity-1, Spell interruption rate down 1%, Damage Taken -1%, Mag. Acc. +1/Mag. Dmg. +1
+
+>You need the follow Staffs: Fire Staff | Ice Staff | Wind Staff | Earth Staff | Thunder Staff | Water Staff | Light Staff | Dark Staff and Craft Rank 30+
+
+* Chatoyant Staff
+
+>Augments: HP+1 MP+1, Enmity-1, Spell interruption rate down 1%, Damage Taken -1%, Mag. Acc. +1/Mag. Dmg. +1
+
+>You need the follow Staffs: Vulcan's Staff | Aquilo's Staff | Auster's Staff | Terra's Staff | Jupiter's Staff | Neptune's Staff | Apollo's Staff | Pluto's Staff and Craft Rank 40+
+
 * Concordia
 
 >Augments: Evasion+1, HP+1 MP+1, Fast Cast+1%, Store TP+1 Subtle Blow+1, Enmity+1
