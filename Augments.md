@@ -1,58 +1,112 @@
+NPC: Armor
+
+Area: The Colosseum
+
+https://www.bg-wiki.com/ffxi/Tatter_and_Scrap_Synergy
+
+![Sky](https://github.com/user-attachments/assets/bbb7383e-f7ef-405f-9a83-e8b93b696b48)
+![Tatter1](https://github.com/user-attachments/assets/1adca8dd-ea7a-4dce-965c-8300de7eaa91)
+![Tatter2](https://github.com/user-attachments/assets/127be424-305d-464b-94a6-2896cbddc456)
+![Tatter3](https://github.com/user-attachments/assets/fdd6c466-1cc0-4e0d-80ab-4004988d2f59)
+***
+* Trade Base Item and Phantasmal abjuration tatter
+* Askar Zucchetto
+
+>Augments: HQ1/HQ2: MP HQ3: Refresh | INT | MND | Enmity+ | Magic Damage Taken
+
+* Askar Korazin
+
+>Augments: Triple Attack | Accuracy | Magic Evasion | Magic Defense Bonus | Zanshin
+
+* Askar Manopolas
+
+>Augments: Double Attack | Great Axe Skill | Scythe Skill | Great Sword Skill | STR
+
+* Askar Dirs
+
+>Augments: Haste | Dark Magic Skill | STR | AGI | VIT
+
+* Askar Gambieras
+
+>Augments: Critical Hit Rate | Evasion | Subtle Blow | Ranged Accuracy | Critical Hit Damage
+***
+* Trade Base Item and Neptunal abjuration tatter
+* Denali Bonnet
+
+>Augments: Double Attack | INT | CHR | VIT | Attack
+
+* Denali Jacket
+
+>Augments: DEX | Attack | Conserve TP | Store TP | Pet: Store TP
+
+* Denali Wristbands
+
+>Augments: Critical Hit Damage | Accuracy | Dagger Skill | Sword Skill | Axe Skill
+
+* Denali Kecks
+
+>Augments: Critical Hit Rate | Evasion | Accuracy | Subtle Blow | Pet: Accuracy/Ranged Accuracy
+
+* Denali Gamashes
+
+>Augments: STR | Attack | Great Axe Skill | Scythe Skill | Polearm Skill
+***
+* Trade Base Item and Hadean abjuration tatter
+* Goliard Chapeau
+
+>Augments: Pet: Magic Attack Bonus | String Instrument Skill | Elemental Magic Skill | Enhancing Magic Skill | Pet: Magic Accuracy
+
+* Goliard Saio
+
+>Augments: Magic Accuracy | INT | MND | CHR | Magic Critical Hit Rate
+
+* Goliard Cuffs
+
+>Augments: Magic Attack Bonus | Spell Interruption Rate | Conserve MP | Pet: Magic Attack Bonus | MP
+
+* Goliard Trews
+
+>Augments: Magic Attack Bonus | Elemental Magic Skill | Blood Pact Ability Delay | Pet: Critical Hit Rate | Pet: Attack/Ranged Attack
+
+* Goliard Clogs
+
+>Augments: Singing Skill | Dark Magic Skill | Divine Magic Skill | Enfeebling Magic Skill | MP
+
+***
+
 NPC: Weapons
 
 Area: The Colosseum
 
-These weapons able to get different Augments on this depends on Path you want
-
 * Concordia
+
+>Augments: Evasion+1, HP+1 MP+1, Fast Cast+1%, Store TP+1 Subtle Blow+1, Enmity+1
 
 >You need have the following Chipped Scimitar x1, Cobalt Ore x2, Wolfram Steel x2, Craft Rank 70+
 
-1. Path A - HP/MP +25 STR/VIT +8 Magic Acc +8
-1. Path B - HP +25 DEF +8 Emnity +10 Dmg Taken -5%
-1. Path C - Blu Magic Skill +10 Magic Acc +8 Subtle Blow +5 Fastcast +5
-
-***
-
 * Galatyn
+
+>Augments: Dbl.Atk.+1%, HP+1 MP+1, Enmity+1, Fast Cast+1%, Accuracy+1
 
 >You need have the following Dull Claymore x1, Cobalt Ore x1, Wolfram Steel x3, Craft Rank 70+
 
-1. Path A - Acc +15 Double Atk +5 Emnity +10 All Ele Res +5
-1. Path B - HP +25 DEF +8 Emnity +8 Dmg Taken -5%
-1. Path C - HP/MP +10 Magic Acc +8 Subtle Blow +5 Fastcast +5
-
-***
-
 * Majestas
 
+>Augments: All songs +1, Pet: Mag.Acc.+1 Mag.Dmg.+1, INT+1 MND+1, Fast Cast+1%, HP+1 MP+1
 
 >You need have the following Cracked Staff x1, Cobalt Ore x1, Wolfram Steel x2, Craft Rank 70+
 
-
-1. Path A - INT/MND +8 ACC/ATK +10 Dmg Taken -5% All Songs +2
-1. Path B - HP/MP +15 Fastcast +5 Spell interruption rate down +5 Magic Crit +3
-1. Path C - MP +10 Magic dmg taken -5% Magic Acc +5 Pet Mag.Acc.+5 Mag.Dmg.+5
-
-***
-
 * Sarissa
+
+>Augments: Store TP+1, STR+1 DEX+1, STR+1 VIT+1, Pet: Dbl.Att.+1%, Crit.hit rate+1%
 
 >You need have the following Blunt Lance x1, Cobalt Ore x1, Wolfram Steel x2, Craft Rank 70+
 
-1. Path A - Atk +15 Store TP +5 STR/DEX +8 Pet Str/Dex/Vit +4
-1. Path B - HP +15 Crit.hit rate +5% Double Atk +3 Pet Dbl Atk +4
-1. Path C - MP +15 Store TP +5 STR/VIT +8 Pet Magic Acc.+4 Magic Dmg.+4
-
-***
-
 * Machismo
 
->You need have the following Edgeless Knife x1, Cobalt Ore x2, Wolfram Steel x1, Craft Rank 70+
+>Augments: Store TP+1, Crit.hit rate+1%, Dbl.Atk.+1%, DEX+1 AGI+1, Store TP+1 Subtle Blow+1
 
-1. Path A - HP +15 Store TP +5 Range Acc +10 Range Atk +10
-1. Path B - HP +10 Crit.hit rate +5% Double Atk +3 Dex/Agi +5
-1. Path C - Crit.hit rate +5% Store TP +5 Eva +8 Phys. dmg. taken -4%
+>You need have the following Edgeless Knife x1, Cobalt Ore x2, Wolfram Steel x1, Craft Rank 70+
 
 ***
 NPC: Magian Moogle (Green)
