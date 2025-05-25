@@ -67,22 +67,6 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td align="center">Ayapec</td>
-<td align="center">Shrewd Pumps<br>Bloodbead Gorget<br>Bricta's Cuffs</td>
-</tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
-</tr>
-<tr>
-<td align="center">Borealis Shadow</td>
-<td align="center">Bahram Cuisses<br>Setanta's Ledelsens<br>Bloodbead Gorget</td>
-</tr>
-<tr>
-<td align="center"></td>
-<td align="center"></td>
-</tr>
-<tr>
 <td align="center">Bounding Belinda</td>
 <td align="center">Emico Mantle<br>Salire Belt<br>Adsilio Boots<br>Adsilio Boots +1</td>
 </tr>
@@ -107,16 +91,56 @@
 <td align="center"></td>
 </tr>
 <tr>
-<td align="center">Sovereign Behemoth</td>
-<td align="center">Defending Ring<br>Brave Grip<br>Wise Strap<br>Orcish Gauntlets</td>
+<td align="center">Ironhorn Baldurnos</td>
+<td align="center">Black Tathlum<br>Toreador's Ring<br>Shrewd Pumps<br>Bloodbead Gorget</td>
 </tr>
 <tr>
 <td align="center"></td>
 <td align="center"></td>
 </tr>
 <tr>
-<td align="center">Tolba</td>
-<td align="center">Hecate's Cape<br>Tiercel Necklace<br>Oily Trousers<br>Fragarach</td>
+<td align="center">Sleepy Mabels</td>
+<td align="center">Bricta's Cuffs<br>Setanta's ledelsens<br>Bloodbead Gorget<br>Brave Grip</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Serpopard Ninlils</td>
+<td align="center">Wise Strap<br>Orcish Gauntlets<br>Hecate's Cape<br>Tiercel Necklace</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Valkurm Imperators</td>
+<td align="center">Oily Trousers<br>Fragarach<br>Ancient Torque<br>Morgana Cotehardie</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Borealis Shadow</td>
+<td align="center">Zahak's Mail<br>Avalon Shield<br>Fragarach<br>Hecate's Cape<br>Setanta's ledelsens<br>Orcish Gauntlets<br>Toreador's Ring<br>Bricta's Cuffs</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Carousing Celines</td>
+<td align="center">Amity Cape<br>Cassie Earring<br>Vali's Bow<br>Retaliators</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Ayapec</td>
+<td align="center">Lleu's Charm<br>Silktone<br>Shark Strap<br>Venturer's Belt</td>
 </tr>
 <tr>
 <td align="center"></td>
@@ -124,7 +148,23 @@
 </tr>
 <tr>
 <td align="center">Hidhaegg</td>
-<td align="center">Ancient Torque<br>Morgana Cotehardie<br>Zahak's Mail<br>Avalon Shield</td>
+<td align="center">Nightfall<br>Aslan Cape<br>Nyx Gorget<br>Oracle's Gloves<br>Enkidu's Harness<br>Enkidu's Mittens</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Sovereign Behemoth</td>
+<td align="center">Defending Ring<br>Dervish Sword<br>Beaivi's Scepter<br>Chtonic Staff<br>Sortilevel Staff<br>Colossus's Mantle<br>Shadow Mantle</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Tolba</td>
+<td align="center">Enkidu's Leggings<br>Oracle's Braconi<br>Oily Valhalla Breastplate<br>Hirudinea Earring<br>Animator +1<br>Mamool Ja Earring</td>
 </tr>
 </tbody>
 </table>
