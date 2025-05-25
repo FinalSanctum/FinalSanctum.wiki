@@ -70,10 +70,10 @@
 
 ** Abyssea
 |🐤 	|Abyssea 	
-|❌ 	|Bastion 	
+|⚠️ 	|Bastion 	
 |❌ 	|Legion 	
 |❌ 	|Meeble Burrows 	
-|❌ 	|Voidwatch
+|⚠️ 	|Voidwatch
 
 ** Seekers of Adoulin
 |❌ 	|Skirmish 	
@@ -86,14 +86,14 @@
 Modern Era
 |❌ 	|AMAN Trove 	
 |❌ 	|Ambuscade 	
-|❌ 	|Domain Invasion 	
+|⚠️ 	|Domain Invasion 	
 |❌ 	|Dynamis Divergence 	
 |❌ 	|High-Tier Mission Battlefields 	
-|❌ 	|Geas Fete 	
+|⚠️ 	|Geas Fete 	
 |❌ 	|Odyssey 	
 |❌ 	|Omen 	
 |❌ 	|Sacred Kindred Crest Notorious Monsters (SKCNM) 	
-|❌ 	|Unity 
+|⚠️ 	|Unity 
 
 * Hobby & Misc
 |❌ 	|Adventuring Fellows 	
