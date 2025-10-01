@@ -1,6 +1,6 @@
 NPC: Armor
 
-Area: The Colosseum
+Area: Mog Garden
 
 https://www.bg-wiki.com/ffxi/Tatter_and_Scrap_Synergy
 
@@ -76,7 +76,7 @@ https://www.bg-wiki.com/ffxi/Tatter_and_Scrap_Synergy
 
 NPC: Weapons
 
-Area: The Colosseum
+Area: Mog Garden
 
 * Iridal Staff
 
