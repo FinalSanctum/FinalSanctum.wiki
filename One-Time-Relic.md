@@ -1,6 +1,6 @@
-Starting NPC: Relic - The Colosseum
+Starting NPC: Relic - Mog Garden
 
-Enter via Colosseum Crystal (Northern San d'Oria, Port Bastok, Port Windurst)
+Enter via Mog Garden Crystal (Northern San d'Oria, Port Bastok, Port Windurst)
 
 Would you like to have a relic? If you get Craft 100, be able to obtain One time Relic.
 
