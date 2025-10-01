@@ -59,3 +59,7 @@
 [Anniversary](https://github.com/FinalSanctum/FinalSanctum/wiki/Anniversary)
 
 [New Years](https://github.com/FinalSanctum/FinalSanctum/wiki/New-Years)
+
+[GM Events](https://github.com/FinalSanctum/FinalSanctum/wiki/GM-Events)
+
+[VanaFest](https://github.com/FinalSanctum/FinalSanctum/wiki/VanaFest)
