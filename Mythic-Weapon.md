@@ -1,6 +1,6 @@
 **Repeatable: Yes**
 
-Starting NPC: Start Mythic (The Colosseum)
+Starting NPC: Start Mythic (Mog Garden)
 
 Ending NPC: Seaprince's Tombstone (Caedarva Mire)
 
