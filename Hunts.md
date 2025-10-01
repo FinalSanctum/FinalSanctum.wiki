@@ -1,6 +1,6 @@
-**Start NPC**: Hunts - The Colosseum
+**Start NPC**: Hunts - Mog Garden
 
-Enter via Colosseum Crystal (Northern San d'Oria, Port Bastok, Port Windurst)
+Enter via Mog Garden Crystal (Northern San d'Oria, Port Bastok, Port Windurst)
 
 **Repeatable**: Yes (weekly)
 
