@@ -73,3 +73,12 @@ Hunts is randomly chosen. You are able to hunt HNM's, VNM's, NM's across Vana'di
 * Eisen Grip
 * Senjuinrikio
 * Soboro Sukehiro
+
+***
+Across Vana'diel there is some NM's to be hunted. They will give players Sacred Kindred Crest, amount will be random. They also will have random pop timers so that player have a chance to claim a NM.
+
+Boulder - Norg
+
+You can store your Sacred Kindred Crest with Boulder and make purchase's with them.
+
+You can purchase Trust, Furnishings, Style Weapons, Maze Monger, Stronghold Invasion items from this NPC. Make sure you have enough space before purchase.
