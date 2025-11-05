@@ -42,11 +42,11 @@ After that you are ready to connect.
 
 **Ashita**
 
-Download [Ashita](https://www.ashitaxi.com/) 
+Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1nxITpkZwpM_YZPGNg-vl1J5jzJyKL-cS/view?usp=sharing)
 
 Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases)
 
-Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1X72YHSrpswsXe1xfUN9LWhvcLuaF0bEA/view?usp=sharing)
+Download [Ashita](https://www.ashitaxi.com/)
 
 NOTE: ASHITA WILL INSTALL INTO WHATEVER DIRECTORY YOU PLACE THE DOWNLOADED EXECUTABLE FROM.
 So make sure place in a New Folder of location you want it
