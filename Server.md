@@ -44,6 +44,8 @@
 
 [Organ Storage](https://github.com/FinalSanctum/FinalSanctum/wiki/Organ-Storage)
 
+[Limbus Storage](https://github.com/FinalSanctum/FinalSanctum/wiki/Limbus-Storage)
+
 [Quest](https://github.com/FinalSanctum/FinalSanctum/wiki/Quest)
 
 [Gear](https://github.com/FinalSanctum/FinalSanctum/wiki/Custom-Gear)
