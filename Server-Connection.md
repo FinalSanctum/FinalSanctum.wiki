@@ -42,7 +42,7 @@ After that you are ready to connect.
 
 **Ashita**
 
-Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1nxITpkZwpM_YZPGNg-vl1J5jzJyKL-cS/view?usp=sharing)
+Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1ecjedpgdtJOYGZFd7yaubWGkk0pAmYbI/view?usp=sharing)
 
 Only download the XiLoader if you need the latest
 Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases)
