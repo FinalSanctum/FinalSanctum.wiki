@@ -1,8 +1,8 @@
 Area: Tavnazian Safehold
 
-NPC: Melleupaux
+NPC: Rhazek
 
-Melleupaux will allow you to store organs obtained from Al'Taieu and will be take out 1, 6, 12 or All
+Rhazekwill allow you to store organs obtained from Al'Taieu and will be take out 1, 6, 12 or All
 
 >Phuabo Organ
 
