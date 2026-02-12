@@ -16,6 +16,8 @@
 
 !ridechocobo - You can do colors RED, BLUE, BLACK, GREEN, YELLOW "Example !ridechocobo red"
 
+!racing - Allows players to choose a mount for racing only in Chocobo Circuit
+
 !yell - Zone wide /yell
 
 !servertime - Shows the server time
