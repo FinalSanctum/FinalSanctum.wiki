@@ -1,8 +1,8 @@
-Area: Lower Jeuno
+Area: RuLude Gardens
 
-NPC: Rakuru-Rakoru
+NPC: Sylthar
 
-Rakuru-Rakoru will allow you store Forgotten obtained from Dynamis. You will be able to take out 10, 50 or All.
+Sylthar will allow you store Forgotten obtained from Dynamis. You will be able to take out 10, 50 or All.
 
 >Forgotten Thought
 
