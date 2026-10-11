@@ -42,40 +42,31 @@ After that you are ready to connect.
 
 **Ashita**
 
-Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1lV-k-watlioSPY_nkbY-KoDo-DXsncrR/view?usp=sharing)
+Download Our Launcher [FinalSanctum](https://drive.google.com/file/d/1j43PtG4PiUOVRb5ddGphYB3M8LAVhhVq/view?usp=sharing)
 
 Only download the XiLoader if you need the latest
 Download [XiLoader](https://github.com/LandSandBoat/xiloader/releases)
 
-NOTE: ASHITA WILL INSTALL INTO WHATEVER DIRECTORY YOU PLACE THE DOWNLOADED EXECUTABLE FROM.
-So make sure place in a New Folder of location you want it
+NOTE: Can put AshitaV4 in your C:/ Folder. Make a shortcut for Ashita-cli to like the Desktop.
 
-Run the executable and let it install – Ashita will automatically open after installation.
+Right click the Ashita-cli Shortcut. In the target line at the end it would look like `C:\AshitaV4\Ashita-cli.exe localhost.ini`
 
-Edit the pre-existing private server entry for Final Sanctum Configuration:
-
-Right-click on the topmost profile and select “Edit Configuration”.
-Ensure the settings match the ones below:
-
-`Configuration Name: Final Sanctum`
-
-`File: .\\ffxi-bootmod\\xiloader.exe`
-
-`Command: --server IP Goes Here`
-
-![263191841-36cda9a2-204d-4568-bbb7-20af17100596](https://github.com/FinalSanctum/FinalSanctum/assets/143162186/012d3fa3-9ec5-4751-9460-e837ee862fd6)
-
-Save the settings by clicking the icon at the bottom of the window.
-
-Launch the selected profile by clicking the arrow to the right of the profile name. The boot loader window will open, where you can log in and register a new account. To create a new account, enter 2 and hit enter, then enter your username and password and confirm your password.
+Navigate to config\boot and end localhost . Ensure the settings match the ones below:
+```
+[ashita.boot]
+; Private Server Usage
+file        = .\\bootloader\\xiloader.exe
+command     = --server IP Goes Here
+gamemodule  = ffximain.dll
+script      = default.txt
+args        = 
+```
+Once have all that added, click on Ashita Shortcut on the Desktop or location you make the Shortcut. The boot loader window will open, where you can log in and register a new account. To create a new account, enter 2 and hit enter, then enter your username and password and confirm your password.
 
 ![263192063-e96dc7f4-3bf8-4551-97e1-21414b88438b](https://github.com/FinalSanctum/FinalSanctum/assets/143162186/3f1aabec-09f3-4755-a648-8f58c9a068c6)
 
 To log in, enter 1 and enter your username and password.
-If you want Ashita to remember your username and password, you can put them into the Command section of the profile configuration as such:
 
-Open Ashita
-right-click on the profile name and select “Edit Configuration”
 Insert the following commands to the Command section (replacing everything that’s there already: 
 
 `--server IP Goes Here --user ReplaceMe --password ReplaceMe`
