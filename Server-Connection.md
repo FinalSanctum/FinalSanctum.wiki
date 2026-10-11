@@ -69,7 +69,7 @@ To log in, enter 1 and enter your username and password.
 
 Insert the following commands to the Command section (replacing everything that’s there already: 
 
-`--server IP Goes Here --user ReplaceMe --password ReplaceMe`
+`--server IP Goes Here --user ReplaceMe --pass ReplaceMe`
 
 ***
 
@@ -116,7 +116,7 @@ The xiloader window will open, where you can log in and register a new account. 
 To log in, enter 1 and enter your username and password.
 If you want the program to remember your username and password, you can put them into the args section of the settings.xml file as below:
 
-`<args>--server IP Goes Here --user ReplaceMe --password ReplaceMe</args>`
+`<args>--server IP Goes Here --user ReplaceMe --pass ReplaceMe</args>`
 
 ***
 
